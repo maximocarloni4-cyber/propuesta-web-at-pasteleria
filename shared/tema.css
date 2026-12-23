@@ -1,0 +1,9 @@
+/* AT Pastelería Creativa: colores y letras. Cambiá acá y cambia toda la web */
+:root{
+  --paper:#FFFFFF; --paper2:#FDEBF0; --field:#FFFFFF;
+  --ink:#243A2B; --soft:#465A4C; --muted:#5C6F62;
+  --line:#F0D3DB; --edge:#9A8A8F;
+  --accent:#2F6242; --accent2:#224A31; --on:#FFFFFF; --accent-t:#B8325A;
+  --disp:'Young Serif',Georgia,serif; --sans:'Outfit',system-ui,sans-serif;
+  --dw:400; --ds:0.98; --ds3:0.98; --ls:-.01em; --r:22px; --rb:999px;
+}
