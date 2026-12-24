@@ -6,6 +6,27 @@ window.NEG={
  "tel": "03416190200",
  "pre": "receta-",
  "unico": 0,
+ "mano": {
+  "act": [
+   [
+    "#tw",
+    ".bl .pr"
+   ],
+   [
+    "#jw",
+    "#j5"
+   ],
+   [
+    ".fic [data-sumar]",
+    ".fic .pr"
+   ]
+  ],
+  "ped": [
+   ".vit",
+   "encargo.html",
+   "Ver mi encargo"
+  ]
+ },
  "sumado": "anotado en tu encargo",
  "items": [
   {
